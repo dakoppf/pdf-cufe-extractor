@@ -24,24 +24,24 @@ Consiste en crear un script en **Python** que extraiga la información del **CUF
 
 1. Clonar o descargar el repositorio
 
-    git clone https://github.com/dakoppf/pdf-cufe-extractor.git
-    cd pdf_cufe_extractor
+        git clone https://github.com/dakoppf/pdf-cufe-extractor.git
+        cd pdf_cufe_extractor
 
 2. Crear y activar un entorno virtual
 
     ## Windows
 
-    python -m venv venv
-    venv\Scripts\activate
+        python -m venv venv
+        venv\Scripts\activate
 
     ## macOS / Linux
 
-    python3 -m venv venv
-    source venv/bin/activate
+        python3 -m venv venv
+        source venv/bin/activate
 
 3. Instalar dependencias
 
-    pip install -r requirements.txt
+        pip install -r requirements.txt
 
 4. Ejecución
     
@@ -51,7 +51,7 @@ Consiste en crear un script en **Python** que extraiga la información del **CUF
 
 5. Ejecutar el script desde la raíz del proyecto:
 
-    python extractor.py
+        python extractor.py
 
 
 Al finalizar, se generará automáticamente el archivo:
